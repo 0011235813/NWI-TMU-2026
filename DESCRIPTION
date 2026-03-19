@@ -1,0 +1,15 @@
+Package: NWITmuQaApp
+Title: NWI TMU & QA Documentation App
+Version: 1.0.0
+Authors@R: person("Oklahoma Water Resources Board", role = c("aut", "cre"))
+Description: A Shiny application for generating FGDC-compliant Target Mapping Unit
+    (TMU) and Quality Assurance documentation for National Wetlands Inventory (NWI)
+    mapping projects, in accordance with the 2025 FGDC Wetlands Mapping Standard.
+License: MIT
+Encoding: UTF-8
+Imports:
+    shiny,
+    officer,
+    htmltools
+Suggests:
+    pagedown
